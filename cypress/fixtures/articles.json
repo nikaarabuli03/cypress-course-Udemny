@@ -1,0 +1,69 @@
+{
+  "articles": [
+    {
+      "slug": "First mock artickle",
+      "title": "First mock artickle",
+      "description": "Discover Bondar Academy's unique place in the educational landscape, where value-focused and efficient learning approaches converge. Our goal is to rapidly enhance your professional technical skills, boosting your market competitiveness and paving the way for higher-paying job opportunities. The speed of your progress is in your hands – you set the pace, and we provide the solutions and support to help you achieve your desired outcomes.",
+      "body": "Bondar Academy is a leading platform for efficient education, designed to boost your technical skills and advance your career in Quality Assurance (QA). Our program features a balanced mix of pre-recorded lectures and live sessions, allowing each student to study at their own pace and at a time that suits them. \n\nOur instructors are readily available on our Slack Workspace for support. Whether it's a quick question or a more complex issue requiring a Zoom call or Slack Huddle for screen sharing and live discussion, we're here to assist. Additionally, each class comes with a comprehensive question bank for self-assessment. Following each lecture, you have the opportunity to validate your understanding and readiness to progress to the next topic. You set the pace, and we provide the solutions to ensure you achieve your desired outcomes.\n\nSignUp today: https://www.bondaracademy.com",
+      "tagList": [
+        "qa career",
+        "Bondar Academy",
+        "QA Skills",
+        "Value-Focused"
+      ],
+      "createdAt": "2024-01-27T21:52:32.682Z",
+      "updatedAt": "2024-01-27T21:52:32.682Z",
+      "favorited": false,
+      "favoritesCount": 949,
+      "author": {
+        "username": "Artem Bondar",
+        "bio": null,
+        "image": "https://storage.googleapis.com/bondar-academy-visuals/Android.png",
+        "following": false
+      }
+    },
+    {
+      "slug": "Second mock artickle",
+      "title": "Second mock artickle",
+      "description": "As educational practices evolve, video tutorials have emerged as the most efficient method for imparting theoretical knowledge. At Bondar Academy, we prioritize expertly structured and crafted video tutorials, ensuring you learn quickly and effectively and advance your skills.",
+      "body": "At Bondar Academy, we prioritize the value of your time and the efficiency of your education, distinguishing our approach from traditional colleges and live boot camps. Forget long, tedious live lectures on a fixed schedule. With us, you learn at your convenience and pace through optimized, structured video lectures. \n\nWe understand your goal is rapid knowledge acquisition. Our pre-recorded and well-organized lectures are designed precisely for this, ensuring no slowdowns from group dynamics or unrelated instructor anecdotes. \n\nDive straight into the subject matter, learn efficiently, and if questions arise, our immediate support on the Slack Workspace is there to streamline your learning process and swiftly remove any roadblocks.",
+      "tagList": [
+        "Bondar Academy",
+        "Video Lectures",
+        "Tutorials"
+      ],
+      "createdAt": "2024-01-27T21:50:38.825Z",
+      "updatedAt": "2024-01-27T21:50:38.825Z",
+      "favorited": false,
+      "favoritesCount": 399,
+      "author": {
+        "username": "Artem Bondar",
+        "bio": null,
+        "image": "https://storage.googleapis.com/bondar-academy-visuals/Android.png",
+        "following": false
+      }
+    },
+    {
+      "slug": "Thrid mock artickle",
+      "title": "Thrid mock artickle",
+      "description": "Self-assessment is an essential tool for gauging your understanding of lecture material. It answers critical questions: Have you grasped everything correctly? Is there anything you've missed? Are you prepared for the next lesson? These assessments ensure that you build a solid foundation of knowledge, confidently and efficiently paving the way for swift progress and effective learning outcomes.",
+      "body": "Traditional educational institutions, such as colleges and universities, commonly use tests and assessments to measure knowledge. This approach is effective for gauging student performance, but it's not without drawbacks. In these settings, assessments after every lecture aren't feasible due to the time required for teachers to evaluate them. This often leads to students having a false sense of understanding, believing they've comprehended all aspects of a lecture when, in reality, small but crucial details might be missed. These 'knowledge gaps' can accumulate, making more complex topics difficult to grasp later on.\n\nAt Bondar Academy, we address this challenge by implementing self-assessments after every lecture. These are designed to cover key questions that ensure a thorough understanding of the material, essential for comfort and success in future lectures. The number of questions varies, ranging from 3-4 to 15-20, depending on the lecture's significance and the volume of critical information. With these self-assessments, students receive immediate feedback, helping them determine if they've fully understood the lecture or if they need to revisit certain parts or seek assistance from our instructors in the Slack Workspace.",
+      "tagList": [
+        "Self-Assessment",
+        "Test",
+        "Exam"
+      ],
+      "createdAt": "2024-01-27T21:48:36.340Z",
+      "updatedAt": "2024-01-27T21:48:36.340Z",
+      "favorited": false,
+      "favoritesCount": 198,
+      "author": {
+        "username": "Artem Bondar",
+        "bio": null,
+        "image": "https://storage.googleapis.com/bondar-academy-visuals/Android.png",
+        "following": false
+      }
+    }
+  ],
+  "articlesCount": 10
+}
